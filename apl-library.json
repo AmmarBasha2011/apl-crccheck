@@ -1,0 +1,20 @@
+{
+  "name": "crccheck",
+  "package": "crccheck",
+  "version": "1.0.0",
+  "title": "مكتبة crccheck — مكتبة crccheck للغة APL للغة APL",
+  "description": "مكتبة crccheck للغة APL. كلمات عربية للغة APL تلف حزمة crccheck.",
+  "entry": "crccheck_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crccheck"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crccheck"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crccheck"
+}
